@@ -11,6 +11,10 @@
 
 #define HOUJI_CPU_THERM_ALIAS (0x10000 | PM8550_ADC5_GEN3_AMUX_THM1_100K_PU)
 
+&pm8010_n {
+	status = "disabled";
+};
+
 &{/soc/qcom,spmi@c42d000/qcom,pmk8550@0/pon_hlos@1300} {
 	pwrkey-resin-bark {
 		compatible = "qcom,pmk8350-pwrkey-resin-bark";
