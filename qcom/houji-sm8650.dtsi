@@ -924,7 +924,8 @@
 &ramoops_mem {
 	reg = <0x0 0xa7000000 0x0 0x400000>;
 	console-size = <0x200000>;
-	pmsg-size = <0x200000>;
+	pmsg-size = <0x100000>;
+	record-size = <0x100000>;
 };
 
 &adsp_slpi_mem {
