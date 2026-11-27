@@ -14,7 +14,8 @@ add-overlays = $(foreach o,$1,$(foreach b,$2,$(eval $(basename $b)-$(basename $o
 ifneq ($(CONFIG_ARCH_QTI_VM), y)
 
 ifeq ($(CONFIG_TARGET_PRODUCT_HOUJI),y)
-HOUJI_BASE_DTB := pineapple.dtb pineapple-v2.dtb pineapplep.dtb pineapplep-v2.dtb
+HOUJI_BASE_DTB := pineapple-houji.dtb pineapple-v2-houji.dtb \
+		 pineapplep-houji.dtb pineapplep-v2-houji.dtb
 dtb-$(CONFIG_ARCH_PINEAPPLE) += $(HOUJI_BASE_DTB) houji-sm8650-overlay.dtbo
 pineapple-overlays-dtb-$(CONFIG_ARCH_PINEAPPLE) += $(HOUJI_BASE_DTB) houji-sm8650-overlay.dtbo
 else

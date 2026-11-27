@@ -4,6 +4,7 @@
 
 #ifndef PINEAPPLE_SPLASH_ADDR
 #define PINEAPPLE_SPLASH_ADDR 0xd5100000
+#define PINEAPPLE_DISPLAY_RDUMP_NODE disp_rdump_region@d5100000
 #define PINEAPPLE_DISPLAY_RDUMP_SIZE 0x00800000
 #endif
 
@@ -51,7 +52,7 @@
 		pinctrl-0 = <&display_panel_avdd_default>;
 	};
 
-	disp_rdump_memory: disp_rdump_region@d5100000 {
+	disp_rdump_memory: PINEAPPLE_DISPLAY_RDUMP_NODE {
 		reg = <PINEAPPLE_SPLASH_ADDR PINEAPPLE_DISPLAY_RDUMP_SIZE>;
 		label = "disp_rdump_region";
 	};
