@@ -1,4 +1,6 @@
+#define XIAOMI_SM8650
 #include "pineapple-mtp.dtsi"
+#undef XIAOMI_SM8650
 
 &soc {
 	dump_display_mem: dump_display_region@816e0000 {

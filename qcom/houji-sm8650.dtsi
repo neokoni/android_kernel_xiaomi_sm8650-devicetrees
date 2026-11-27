@@ -568,6 +568,7 @@
 };
 
 &qupv3_se4_spi {
+	qcom,touch-active = "synaptics,tcm-spi";
 	status = "ok";
 	pinctrl-0 = <&mi_ts_spi_mosi_active>, <&mi_ts_spi_miso_active>,
 				<&mi_ts_spi_clk_active>, <&mi_ts_spi_cs_active>;
@@ -914,4 +915,8 @@
 	qcom,shutdown-voltage = <3150>;
 	mi,support-shutdown-delay;
 	mi,support-fast-update-timer;
+};
+
+&sdhc_2 {
+	status = "disabled";
 };
