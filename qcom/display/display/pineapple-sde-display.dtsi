@@ -2,6 +2,11 @@
 #include "pineapple-sde-display-common.dtsi"
 #include <dt-bindings/clock/qcom,dispcc-pineapple.h>
 
+#ifndef PINEAPPLE_SPLASH_ADDR
+#define PINEAPPLE_SPLASH_ADDR 0xd5100000
+#define PINEAPPLE_DISPLAY_RDUMP_SIZE 0x00800000
+#endif
+
 &pm8550_gpios {
 	display_panel_avdd_default: display_panel_avdd_default {
 		pins = "gpio11";
@@ -47,14 +52,14 @@
 	};
 
 	disp_rdump_memory: disp_rdump_region@d5100000 {
-		reg = <0xd5100000 0x00800000>;
+		reg = <PINEAPPLE_SPLASH_ADDR PINEAPPLE_DISPLAY_RDUMP_SIZE>;
 		label = "disp_rdump_region";
 	};
 };
 
 &reserved_memory {
 	splash_memory: splash_region {
-		reg = <0x0 0xd5100000 0x0 0x02b00000>;
+		reg = <0x0 PINEAPPLE_SPLASH_ADDR 0x0 0x02b00000>;
 		label = "cont_splash_region";
 	};
 	/*

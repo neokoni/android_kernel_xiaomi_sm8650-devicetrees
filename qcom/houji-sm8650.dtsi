@@ -930,3 +930,15 @@
 &adsp_slpi_mem {
 	reg = <0x0 0x9df00000 0x0 0x4680000>;
 };
+
+&hwfence_shbuf {
+	reg = <0x0 0xff100000 0x0 0x2dd000>;
+};
+
+&oem_vm_mem {
+	status = "disabled";
+};
+
+&{/soc/gh-secure-vm-loader@1} {
+	status = "disabled";
+};
