@@ -3,6 +3,7 @@
 
 #include "houji-sm8650.dtsi"
 #include "houji-sm8650-bluetooth.dtsi"
+#include "houji-mmrm.dtsi"
 
 / {
 	model = "Qualcomm Technologies, Inc. Houji based on SM8650";
