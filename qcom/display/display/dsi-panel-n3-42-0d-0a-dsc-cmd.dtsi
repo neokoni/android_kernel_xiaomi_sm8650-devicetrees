@@ -1344,6 +1344,9 @@
 				/* mode: 1 idle, 2 auto, 3 qsync */
 				/*   1 << 14 | 120 << 7 | 10     */
 				qcom,mdss-dsi-h-sync-skew = <31754>;
+				mi,mdss-dsi-ddic-mode = "idle";
+				mi,mdss-dsi-sf-framerate = <120>;
+				mi,mdss-dsi-ddic-min-framerate = <10>;
 				mi,mdss-dc-status-control-dc-6C-cfg = <0x02 0x00>;
 
 				qcom,mdss-dsi-on-command = [
@@ -1629,6 +1632,9 @@
 				/* mode: 1 idle, 2 auto, 3 qsync */
 				/*   1 << 14 | 120 << 7 | 1     */
 				qcom,mdss-dsi-h-sync-skew = <31745>;
+				mi,mdss-dsi-ddic-mode = "idle";
+				mi,mdss-dsi-sf-framerate = <120>;
+				mi,mdss-dsi-ddic-min-framerate = <1>;
 				mi,mdss-dc-status-control-dc-6C-cfg = <0x02 0x00>;
 
 				qcom,mdss-dsi-on-command = [
@@ -2154,6 +2160,9 @@
 				/* mode: 1 idle, 2 auto, 3 qsync */
 				/*   2 << 14 | 120 << 7 | 10*/
 				qcom,mdss-dsi-h-sync-skew = <48138>;
+				mi,mdss-dsi-ddic-mode = "auto";
+				mi,mdss-dsi-sf-framerate = <120>;
+				mi,mdss-dsi-ddic-min-framerate = <10>;
 				mi,mdss-dc-status-control-dc-6C-cfg = <0x02 0x00>;
 
 				qcom,mdss-dsi-on-command = [
@@ -2439,6 +2448,9 @@
 				/* mode: 1 idle, 2 auto, 3 qsync */
 				/*   3 << 14 | 60 << 7 | 24      */
 				qcom,mdss-dsi-h-sync-skew = <56856>;
+				mi,mdss-dsi-ddic-mode = "qsync";
+				mi,mdss-dsi-sf-framerate = <60>;
+				mi,mdss-dsi-ddic-min-framerate = <24>;
 				qcom,qsync-mode-min-refresh-rate=<24>;
 				mi,mdss-dc-status-control-dc-6C-cfg = <0x02 0x00>;
 
@@ -2779,6 +2791,9 @@
 				/* mode: 1 idle, 2 auto, 3 qsync */
 				/*   1 << 14 | 120 << 7 | 127    */
 				qcom,mdss-dsi-h-sync-skew = <31871>;
+				mi,mdss-dsi-ddic-mode = "test";
+				mi,mdss-dsi-sf-framerate = <120>;
+				mi,mdss-dsi-ddic-min-framerate = <127>;
 				mi,mdss-dc-status-control-dc-6C-cfg = <0x02 0x00>;
 
 				qcom,mdss-dsi-on-command = [
