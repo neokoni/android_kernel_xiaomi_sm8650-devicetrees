@@ -1008,3 +1008,14 @@
 &{/soc/gh-secure-vm-loader@1} {
 	status = "disabled";
 };
+
+/* Houji has no RPMh resources for PM8010 N. */
+&regulator_ocp_notifier {
+	/delete-property/ periph-d40-supply;
+	/delete-property/ periph-d41-supply;
+	/delete-property/ periph-d42-supply;
+	/delete-property/ periph-d43-supply;
+	/delete-property/ periph-d44-supply;
+	/delete-property/ periph-d45-supply;
+	/delete-property/ periph-d46-supply;
+};
