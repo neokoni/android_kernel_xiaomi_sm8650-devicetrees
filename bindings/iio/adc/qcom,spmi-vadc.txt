@@ -203,6 +203,14 @@ Channel node properties:
             - Value 3 indicates it will be used for non-thermal clients, for
               detecting threshold violations for that channel.
 
+- qcom,thermal-alias-id:
+    Usage: optional
+    Value type: <u32>
+    Definition: Additional nonzero thermal sensor ID for a temperature-only
+            zone referencing the same ADC channel on "qcom,spmi-adc5-gen3".
+            The alias ID must differ from all physical channel IDs on this
+            ADC. Hardware threshold programming stays with the primary zone.
+
 - qcom,rscale-type:
     Usage: optional
     Value type: <u32>
